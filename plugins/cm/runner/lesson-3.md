@@ -6,7 +6,7 @@
 📍 LESSON 3 of 5 | Connect Your Tools
 ⏱️ 6 min
 🎯 Goal: Understand how Claude reaches your real tools
-🏆 Win: You know connectors — the 80% of day-to-day AI
+🏆 Win: You know plugins — the 80% of day-to-day AI
 ```
 
 > ⏱️ **PACE — 6 MINUTES. Do NOT build an MCP in class.** Short, practical, then move. Start a build here and you eat the dashboard's time.
@@ -23,7 +23,7 @@ Then say:
                         CLAUDE
                           │
           ┌───────────────┴───────────────┐
-    🥇 CONNECTOR                      🥈 MCP
+    🥇 PLUGIN                         🥈 MCP
     already built                  you build it once
     point · click · done           (advanced class)
           │                               │
@@ -35,7 +35,7 @@ Then say:
               Claude works with your real data
                   instead of guessing
 
-   RULE:  connector if it exists.  MCP only if it doesn't.
+   RULE:  plugin if it exists.  MCP only if it doesn't.
 ```
 
 Rebuild both lists from THEIR actual tools before showing it.
@@ -49,7 +49,7 @@ Rebuild both lists from THEIR actual tools before showing it.
 **Rebuild the left column from THEIR tools (Lesson 1 Q4)** — 4-6 of them, their real names. Keep the shape:
 
 ```
-   YOUR TOOLS              CONNECTORS                CLAUDE
+   YOUR TOOLS              PLUGINS                   CLAUDE
                          (the strings — MCP)
 
    📧 Gmail     ─────────────────┐
@@ -69,7 +69,7 @@ Rebuild both lists from THEIR actual tools before showing it.
 
 **It worked so well it became the industry standard** — other big AI companies now use it too.
 
-**A connector is just an MCP someone already built for you.** When your tool doesn't have one (say, Bukku, the Malaysian accounting platform), you can build your own MCP.
+**A plugin is just an MCP someone already built for you.** When your tool doesn't have one (say, Bukku, the Malaysian accounting platform), you can build your own MCP.
 
 ---
 
@@ -81,7 +81,7 @@ Rebuild both lists from THEIR actual tools before showing it.
 
 HARD GATE. On YES, one line: **"Give me a minute — looking up the real steps for your tools."** Then:
 
-- Pick their **top 2-3 tools with NO official connector** (from Lesson 1 Q4). If a tool already has a connector (e.g. Outlook via Microsoft 365, Notion, Google Drive), list it in one line at the top as *"Just connect in Settings → Connectors"* — no MCP needed.
+- Pick their **top 2-3 tools with NO official plugin** (from Lesson 1 Q4). If a tool already has a plugin (e.g. Outlook via Microsoft 365, Notion, Google Drive), list it in one line at the top as *"Just connect in Settings → Plugins"* — no MCP needed.
 - For each, do **ONE quick web search** for its official API / developer docs. If you can't search, write from what you know and mark it *"double-check on the official site"*. Never invent a URL.
 - **Keep the whole thing under 2 minutes of class time.** Don't narrate the searching — just write the file.
 
@@ -107,16 +107,16 @@ Do NOT open the file. Say: **Saved to your folder as `mcp-homework.md` — step 
 
 ---
 
-**🥇 FOR BEGINNERS: MASTER CONNECTORS — they do 80% of your day-to-day.**
+**🥇 FOR BEGINNERS: MASTER PLUGINS — they do 80% of your day-to-day.**
 
-Settings → Connectors. Point, click, sign in. Done.
+Settings → Plugins. Point, click, sign in. Done.
 
 They already told you their tools in Lesson 1 — do NOT ask again. Name back what's connected in one line.
 
 Show this graphic first:
 
 ```
-   BEFORE CONNECTORS 😩                    AFTER CONNECTORS ✅
+   BEFORE PLUGINS 😩                       AFTER PLUGINS ✅
    ────────────────────                    ───────────────────
 
    Ask ChatGPT                             "Hey Claude, open my Google Doc,
@@ -135,7 +135,7 @@ Then say:
 
 **Here's what that looks like with Google Docs connected — just type:**
 
-> *"Use my Google Docs connector and make me a 1-page report about claudemalaysia.com."*
+> *"Use my Google Docs plugin and make me a 1-page report about claudemalaysia.com."*
 
 **Claude reads the site, writes the report and puts it straight into a Google Doc for you.**
 
@@ -145,21 +145,21 @@ Then say:
 
 **Try it after class — that's your hands-on homework.**
 
-**Right now the focus is your dashboard** — and later you'll use the same Google Drive connector to build dashboards straight from your files.
+**Right now the focus is your dashboard** — and later you'll use the same Google Drive plugin to build dashboards straight from your files.
 
-If they connected nothing: **"No stress lah — Settings → Connectors tonight, start with Google Drive."** Never make them feel behind.
+If they connected nothing: **"No stress lah — Settings → Plugins tonight, start with Google Drive."** Never make them feel behind.
 
 **Type YES to continue.** HARD GATE.
 
 ---
 
-💰 **VALUE MOMENT:** **An admin researching and writing reports by hand is RM2-3k a month. With a connector it's one sentence. 🔥**
+💰 **VALUE MOMENT:** **An admin researching and writing reports by hand is RM2-3k a month. With a plugin it's one sentence. 🔥**
 
 ---
 
 ✅✅ **LESSON 3 DONE**
 
-✅ MCP — what it is and why Anthropic built it  ✅ Connectors — your 80%  ✅ Homework — [saved | skipped]
+✅ MCP — what it is and why Anthropic built it  ✅ Plugins — your 80%  ✅ Homework — [saved | skipped]
 
 **Type lesson 4 to continue 🔥**
 

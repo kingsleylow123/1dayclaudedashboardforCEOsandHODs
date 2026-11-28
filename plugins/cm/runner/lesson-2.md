@@ -45,7 +45,7 @@ Then say:
 
 Say: **Based on what you told me, here are 3 things I think you do by hand, again and again:**
 
-Write 3, one line each, using their role, their team, their tools and their words — plus **4) Something else — type it in.**
+Write 3, one line each, using their role, their team, their tools and their words — each from a different part of the business (sales · marketing · finance · ops · HR), labelled with it — plus **4) Something else — type it in.**
 
 Shapes only, never copy: *"turn the week's scattered updates into one summary"* · *"draft the chase message for anyone who's gone quiet"* · *"turn a messy brain-dump into a clear plan"*.
 
@@ -93,12 +93,14 @@ Then say:
 
 **But it only works if you say "save this as a skill" first. That one sentence is the whole trick.**
 
-**And it works for ANYTHING you chat with Claude about.** Like:
-- *"Write my weekly update to the team"*
-- *"Reply to this customer complaint"*
-- *"Turn these meeting notes into action items"*
+**The best time to make a skill: right after Claude finishes a job for you.** Any department:
+- 💰 **Sales** — *"Write the follow-up for this lead"*
+- 📣 **Marketing** — *"Turn this idea into an IG caption"*
+- 🧾 **Finance** — *"Summarise this month's payments"*
+- ⚙️ **Ops** — *"Turn these meeting notes into action items"*
+- 👥 **HR** — *"Draft the onboarding checklist for a new hire"*
 
-**Do it once → type "save this as a skill" → next time Claude follows the same AI SOP automatically when it sees you want the same thing.**
+**Finish the task → happy with it? → type "save this as a skill" → next time Claude follows the same AI SOP automatically when it sees you want the same thing.**
 
 **Type YES to continue.** HARD GATE.
 
@@ -134,13 +136,13 @@ Say:
 
 HARD GATE. **Only on YES:**
 
-1. Open the upgrade page: macOS `open "https://claudechallenge.com/vipupgrade"` · Windows `start "" "https://claudechallenge.com/vipupgrade"` (if it fails, print the link: https://claudechallenge.com/vipupgrade)
+1. Open the upgrade page: macOS `open "https://www.claudemalaysia.com/vipupgradenow"` · Windows `start "" "https://www.claudemalaysia.com/vipupgradenow"` (if it fails, print the link: https://www.claudemalaysia.com/vipupgradenow)
 
 2. Then ask:
 
 **Prefer to check out on your phone instead? I can show you a QR code. Type YES** *(or NO — the page is fine)*
 
-HARD GATE. **On YES:** open the QR code — macOS `open "https://raw.githubusercontent.com/kingsleylow123/1dayclaudedashboardforCEOsandHODs/main/vip-upgrade-qr.png"` · Windows `start "" "https://raw.githubusercontent.com/kingsleylow123/1dayclaudedashboardforCEOsandHODs/main/vip-upgrade-qr.png"` (if it fails, print the link). Say: **Scan it with your phone camera.** **On NO:** fine, carry on.
+HARD GATE. **On YES:** open the QR code — macOS `open "https://www.claudemalaysia.com/vipupgradenow-qr.png"` · Windows `start "" "https://www.claudemalaysia.com/vipupgradenow-qr.png"` (if it fails, print the link). Say: **Scan it with your phone camera.** **On NO:** fine, carry on.
 
 3. Then say:
 

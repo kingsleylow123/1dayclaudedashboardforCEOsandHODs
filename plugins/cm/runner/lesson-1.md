@@ -37,7 +37,11 @@ Wait. React in one line. If the answer is under ~10 words, push ONCE: *"Give me 
 
 **Q3 — HARD GATE:** Who do you report to, or who reports to you?
 
-Both directions — board, partners, investors, clients, or nobody if it's your company. And below you: team size, what they own.
+**Above you:** a board, partners, investors, clients — or nobody if it's your own company.
+*e.g. Partner — Guan · Main client — Anytime Fitness*
+
+**Below you:** team size, and what each person owns.
+*e.g. Huda — Event Operations · Leo — Ads & Marketing · Alycia — HRDC*
 
 If you're the founder and the buck stops with you, just say so.
 
@@ -69,7 +73,7 @@ Just the ones you're in every day.
 
 Wait. React briefly.
 
-> **CONNECTORS — CHECK, DON'T ASK.** Never ask whether they set up connectors — you can already see which tools you have access to. Look at your own available tools and work it out.
+> **PLUGINS — CHECK, DON'T ASK.** Never ask whether they set up plugins — you can already see which tools you have access to. Look at your own available tools and work it out.
 > Confirm it back as a win in one line: **"Good — I can see your Gmail, Calendar and Drive are connected. That's what we'll pull your dashboard from later."**
 > If you can see nothing, don't flag it — note it silently and handle it in Lesson 5, which has a path for exactly this.
 

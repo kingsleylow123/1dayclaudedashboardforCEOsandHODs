@@ -64,9 +64,9 @@ Say:
 **Pro move:** if you've done your homework and connected Google Drive, just say it in plain English — *"pull my [Sales] folder from Google Drive and make a dashboard."*
 
 HARD GATE. Then handle what they gave you:
-- **YES** → pull from the connectors you can actually reach (see PULL below).
+- **YES** → pull from the plugins you can actually reach (see PULL below).
 - **File dragged in** → copy it to `~/Desktop/Claude Malaysia Beginner 101/data/` and read it properly. Spreadsheet: work out what each column is. PDF or doc (a report, a P&L, a board pack): pull out the figures that fit their dashboard.
-- **A link or a Drive folder** → open it (works with the Drive connector on). For a folder, list what's in it and use the files that fit. **If you genuinely can't read it, say so straight away:** *"Can't get into that one from here — drag the file in instead."* Never pretend you read it, never invent what's in it.
+- **A link or a Drive folder** → open it (works with the Drive plugin on). For a folder, list what's in it and use the files that fit. **If you genuinely can't read it, say so straight away:** *"Can't get into that one from here — drag the file in instead."* Never pretend you read it, never invent what's in it.
 - **Pasted rows / typed numbers** → write them to `~/Desktop/Claude Malaysia Beginner 101/data/my-numbers.csv`.
 - Ambiguous column or figure → ask ONE question. **Never guess what a number means, never silently drop rows.**
 
@@ -91,7 +91,7 @@ Plenty of beginners won't know what to give you. Never make them feel behind.
 
 > ⚠️ **Same projector rule as Lesson 4** — if they asked you to skip email then, skip it now too.
 
-Check which connectors you can ACTUALLY reach (look at your own available tools — don't ask them). Say **"Give me 20 seconds — pulling your actual numbers."** Then 2-4 quick pulls that fit the dashboard they chose. Gmail → unread, anything awaiting a reply. Calendar → today and tomorrow, hours booked. Drive/Sheets → the sheet that fits; if unclear, ask ONE question: **"Which sheet do you check most?"**
+Check which plugins you can ACTUALLY reach (look at your own available tools — don't ask them). Say **"Give me 20 seconds — pulling your actual numbers."** Then 2-4 quick pulls that fit the dashboard they chose. Gmail → unread, anything awaiting a reply. Calendar → today and tomorrow, hours booked. Drive/Sheets → the sheet that fits; if unclear, ask ONE question: **"Which sheet do you check most?"**
 
 - **Read only during the pulls. Never send, delete, reply to, or modify anything.**
 - Everything stays on their machine, baked into their own file — until they choose to publish it.
@@ -99,7 +99,7 @@ Check which connectors you can ACTUALLY reach (look at your own available tools 
 - A pull fails or is empty → move on silently.
 - **If fewer than 2 pulls return usable data and they gave no file** → go to NO DATA above. **NEVER invent a number and pass it off as real.**
 
-> **CHECK BEFORE YOU PROMISE:** if what they asked for lives in a tool you can't reach (say, accounting software with no connector), say so in one line, build the best real thing you can, and add a tile marked *"connect [tool] to fill this"*.
+> **CHECK BEFORE YOU PROMISE:** if what they asked for lives in a tool you can't reach (say, accounting software with no plugin), say so in one line, build the best real thing you can, and add a tile marked *"connect [tool] to fill this"*.
 
 ---
 
@@ -107,7 +107,7 @@ Check which connectors you can ACTUALLY reach (look at your own available tools 
 
 One line while you work: **"Building your dashboard now — give me a minute or two."**
 
-Use **everything you have**: their files first (the headline), then connector pulls, then numbers they typed — or sample data if that's the path. Work out deltas, trends, progress to target, what's needed to close the gap. Tag each figure `live` (connector), `from your file`, `yours` (they typed it) or `sample`.
+Use **everything you have**: their files first (the headline), then plugin pulls, then numbers they typed — or sample data if that's the path. Work out deltas, trends, progress to target, what's needed to close the gap. Tag each figure `live` (plugin), `from your file`, `yours` (they typed it) or `sample`.
 
 ---
 
@@ -125,7 +125,7 @@ Write it **directly to `~/Desktop/Claude Malaysia Beginner 101/build/index.html`
 
 **The only hard rules:**
 - 🚫 **DO NOT print the HTML in chat.** It's hundreds of lines — printing burns minutes and dumps code on a beginner. Write the file, then open it.
-- **Every real number is real** — from a connector, their file, or given by them. If their file had a column you couldn't interpret, leave it out rather than guess. If you need history you don't have, label it honestly ("projected from your target"). Sample data only on the NO DATA path, always bannered.
+- **Every real number is real** — from a plugin, their file, or given by them. If their file had a column you couldn't interpret, leave it out rather than guess. If you need history you don't have, label it honestly ("projected from your target"). Sample data only on the NO DATA path, always bannered.
 - Mark each figure's source subtly (`live` · `from your file` · `yours` · `sample`) so the dashboard never lies about where it came from.
 - **Self-contained:** all CSS and JS inline, no CDN, no `fetch`, no `action=`, no remote fonts or images. It must open by double-clicking, offline, and never send their data anywhere.
 - A timestamp: "Data as of [time], [date]", plus their name and department.
@@ -228,7 +228,7 @@ Say:
 
 **Last build step — let's give your dashboard a link you can open on your phone.**
 
-**Type this:** **"publish this dashboard as an artifact"**
+**Type this:** **"make this dashboard an artifact link"** *("publish this dashboard as an artifact" counts too)*
 
 HARD GATE. **They must type it — never publish unprompted.**
 
@@ -261,7 +261,7 @@ Say: **Here's everything you did today, in one picture. Screenshot this.**
 ```
    ROUTE 1 — from your connected tools
    ─────────────────────────────────────
-   🔌 Connectors          🤖 Claude              🔗 Link
+   🔌 Plugins             🤖 Claude              🔗 Link
    Gmail · Calendar  ──►  "make me a      ──►   "make this an
    Drive · Sheets         dashboard"             artifact"
                                                      │
@@ -273,7 +273,7 @@ Say: **Here's everything you did today, in one picture. Screenshot this.**
    📊 Paste any spreadsheet link  ──►  "make me a dashboard"  ──►  "make this an artifact"
 ```
 
-**That's it. Connectors → Claude → artifact → link. Or just paste a spreadsheet link and say "make me a dashboard".**
+**That's it. Plugins → Claude → artifact → link. Or just paste a spreadsheet link and say "make me a dashboard".**
 
 **Type YES to continue.** HARD GATE.
 
@@ -324,8 +324,8 @@ Nobody remembers a spoken to-do list. Write `~/Desktop/Claude Malaysia Beginner 
 3. [If they're on the fallback option] Set a phone alarm, then paste your agent's line into Claude.
 
 ## This week
-4. Connect your tools: Settings → Connectors. Start with Google Drive / Docs.
-   Try: "Use my Google Docs connector and make me a 1-page report
+4. Connect your tools: Settings → Plugins. Start with Google Drive / Docs.
+   Try: "Use my Google Docs plugin and make me a 1-page report
    about claudemalaysia.com."
    [ONLY if they saved MCP homework] Then try the prompts in mcp-homework.md.
 5. Let your agent run 3 days in a row. Then add a second scheduled task — that's your second agent.
@@ -360,7 +360,7 @@ You told me [their role] — it's [in your global memory | one paste away, in yo
 → *Do it once, type "save this as a skill".*
 
 **3 · Connections**
-Connectors do 80% of the day-to-day. [What's live for them.]
+Plugins do 80% of the day-to-day. [What's live for them.]
 → *Tonight: connect Google Docs, try the 1-page report.*
 
 **4 · Your first agent**
@@ -398,7 +398,7 @@ What you built today          What it costs to buy
 ─────────────────────────────────────────────────
 AI Brain + brand brief        RM2-3k  (agency)
 Automated AI SOP              RM2-3k/mo  (admin/VA)
-Connectors (reports, admin)   RM2-3k/mo  (admin)
+Plugins (reports, admin)      RM2-3k/mo  (admin)
 Your dashboard                RM50k+  (dev team)
 Your first AI agent           RM3-4k/mo  (executive assistant)
 ─────────────────────────────────────────────────
